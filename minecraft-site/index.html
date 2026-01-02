@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minecraft Three.js</title>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./src/style.css"> 
+  </head>
+  <body>
+    
+    <div id="ui-layer" class="absolute inset-0 z-10 flex flex-col items-center justify-center pointer-events-none">
+      <div id="instructions" class="bg-black/60 p-8 text-center text-white border-4 border-gray-400 pointer-events-auto cursor-pointer hover:bg-black/70">
+          <h1 class="text-6xl mb-4 text-mc-sky drop-shadow-[4px_4px_0_rgba(0,0,0,1)]">STEVE'S WORLD</h1>
+          <p class="text-2xl mb-2 text-gray-200">CLICK TO PLAY</p>
+          <div class="text-lg text-gray-400 font-mono mt-4 border-t border-gray-500 pt-4">
+            <p>W,A,S,D to Move | SPACE to Jump</p>
+          </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mc-sky: #87CEEB;
+  --color-mc-grass: #567D46;
+  --font-pixel: "VT323", monospace;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--color-mc-sky);
+  font-family: var(--font-pixel);
+  user-select: none; /* Prevents highlighting text while playing */
+}
